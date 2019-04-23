@@ -1,6 +1,6 @@
 The nature of your documentation goes about as a pointer of how committed your organization is to keeping up quality in general. You need to establish a decent connection, especially while drawing in new clients – what could be more regrettable than furnishing them with a terrible interpretation they can barely get it? The argument is a minefield, and not only anyone can do it. 
 
-**Here are some do's and don'ts of interpretation: **
+**Here are some do's and don'ts of interpretation:**
 
 Do – Tailor every single procedure to the point and setting. Since no two interpretation employments are ever indistinguishable, it is essential to set up a deliberate hard-working attitude and tweak it to relate legitimately to the current task at a convenient time simultaneously. 
 
